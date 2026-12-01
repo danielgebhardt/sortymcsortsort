@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import { webApp } from './scripts/lib/webapp.ts';
 
@@ -10,5 +11,10 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     chunkSizeWarningLimit: 2000,
+  },
+  // Only the repo's own tests: lab sessions keep other checkouts under .claude/worktrees/,
+  // which Vitest's default include (any *.test.ts) would also run.
+  test: {
+    include: ['tests/**/*.test.ts'],
   },
 });
