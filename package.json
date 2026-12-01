@@ -8,30 +8,34 @@
     "preview": "vite preview --host",
     "test": "vitest run",
     "levels": "bash scripts/generate-parallel.sh",
-    "cap:sync": "npm run build && cap sync android",
-    "ios": "npm run build && tsx scripts/icon.ts && cap sync ios",
+    "cap:sync": "pnpm build && cap sync android",
+    "ios": "pnpm build && tsx scripts/icon.ts && cap sync ios",
     "ios:open": "cap open ios"
   },
   "license": "UNLICENSED",
   "dependencies": {
-    "@capacitor/android": "^8.6.2",
-    "@capacitor/core": "^8.6.2",
-    "@capacitor/haptics": "^8.0.2",
-    "@capacitor/preferences": "^8.0.1",
-    "@capacitor/status-bar": "^8.0.4",
-    "phaser": "^4.2.1"
+    "@capacitor/android": "8.6.2",
+    "@capacitor/core": "8.6.2",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/preferences": "8.0.1",
+    "@capacitor/status-bar": "8.0.4",
+    "phaser": "catalog:game"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.2",
-    "@capacitor/ios": "^8.6.2",
-    "@types/node": "^22.20.5",
-    "playwright": "1.63.0",
-    "sharp": "^0.35.5",
-    "tsx": "^4.23.15",
-    "typescript": "^5.9.3",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "@capacitor/cli": "8.6.2",
+    "@capacitor/ios": "8.6.2",
+    "@types/node": "catalog:",
+    "playwright": "catalog:",
+    "sharp": "catalog:",
+    "tsx": "4.23.15",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
 }

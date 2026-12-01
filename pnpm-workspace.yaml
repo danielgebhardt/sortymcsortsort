@@ -1,0 +1,13 @@
+configDependencies:
+  "@kahlani84/pnpm-config": "1.0.1"
+include:
+  "@kahlani84/pnpm-config": [catalog, catalogs.game]
+pnpmfile: []
+minimumReleaseAgeStrict: true
+engineStrict: true
+saveExact: true
+permissions:
+  phaser:
+    skills: false
+allowBuilds:
+  esbuild: false
