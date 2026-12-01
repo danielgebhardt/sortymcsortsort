@@ -1,6 +1,6 @@
 /**
  * App icons for iOS and the web app, derived from the same sources as the Android launcher icon
- * (assets/, which `npx @capacitor/assets generate --android` turned into android/.../res):
+ * (assets/, which `pnpm dlx @capacitor/assets generate --android` turned into android/.../res):
  *
  *   assets/icon-only.png        full icon, opaque, artwork filling most of the square
  *   assets/icon-foreground.png  artwork only, transparent, inside the adaptive-icon safe zone

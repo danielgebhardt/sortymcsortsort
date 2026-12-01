@@ -1,5 +1,5 @@
 // One-off: turn pointless sliders in the shipped levels into plain blocks, keeping every layout.
-// Usage: npx tsx scripts/demote-sliders.ts
+// Usage: pnpm exec tsx scripts/demote-sliders.ts
 import { readFileSync, writeFileSync } from 'node:fs';
 import { chapterFor, pack, PackedLevel, unpack } from '../src/core/progression';
 import { demoteUselessSliders, replay } from '../src/core/solver';

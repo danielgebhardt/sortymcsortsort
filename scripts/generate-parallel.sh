@@ -13,7 +13,7 @@ a=$((FROZEN + 1)); b=$((FROZEN + span * 30 / 100)); c=$((FROZEN + span * 55 / 10
 ranges=("$a $b" "$((b + 1)) $c" "$((c + 1)) $d" "$((d + 1)) $TOTAL")
 i=0
 for r in "${ranges[@]}"; do
-  OUT="$tmp/part$i.json" npx tsx scripts/generate-levels.ts $r > "$tmp/log$i.txt" 2>&1 &
+  OUT="$tmp/part$i.json" pnpm exec tsx scripts/generate-levels.ts $r > "$tmp/log$i.txt" 2>&1 &
   i=$((i + 1))
 done
 wait
