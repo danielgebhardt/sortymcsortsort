@@ -11,3 +11,4 @@ android/app/release/
 *.keystore
 *.jks
 !android/app/debug.keystore
+.idea/
