@@ -21,8 +21,10 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: npm
+          node-version-file: .nvmrc
+
+      - name: pnpm (Corepack, the version in package.json's packageManager)
+        run: corepack enable
 
       - uses: actions/setup-java@v4
         with:
@@ -31,13 +33,13 @@ jobs:
           cache: gradle
 
       - name: Install
-        run: npm ci
+        run: pnpm install --frozen-lockfile
 
       - name: Test
-        run: npm test
+        run: pnpm test
 
       - name: Build web app
-        run: npm run build
+        run: pnpm build
 
       # The same build is the installable web app on GitHub Pages (see the pages job).
       - uses: actions/upload-pages-artifact@v4
@@ -46,7 +48,7 @@ jobs:
           path: dist
 
       - name: Copy web app into Android project
-        run: npx cap sync android
+        run: pnpm exec cap sync android
 
       - name: Build APK
         working-directory: android
@@ -104,14 +106,16 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: npm
+          node-version-file: .nvmrc
+
+      - name: pnpm (Corepack, the version in package.json's packageManager)
+        run: corepack enable
 
       - name: Install
-        run: npm ci
+        run: pnpm install --frozen-lockfile
 
       - name: Web build, icons, Capacitor sync
-        run: npm run ios
+        run: pnpm ios
 
       - name: Build unsigned .ipa
         working-directory: ios/App

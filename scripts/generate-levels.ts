@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { buildLevelWithStats, chapterFor, pack, PACKED_LEVELS } from '../src/core/progression';
 import { replay, slideStats } from '../src/core/solver';
 
-// Usage: npm run levels                            → rebuild (keeps frozen levels; see generate-parallel.sh)
+// Usage: pnpm levels                               → rebuild (keeps frozen levels; see generate-parallel.sh)
 //        tsx scripts/generate-levels.ts            → build all 600 from scratch (ignores freezing!)
 //        tsx scripts/generate-levels.ts 31 40      → just print stats for a range
 //        OUT=part.json tsx scripts/generate-levels.ts 1 150   → write that range to a file (for parallel builds)

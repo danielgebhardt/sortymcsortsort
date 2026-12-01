@@ -5,9 +5,9 @@
  *   3. Offline (context.setOffline), a reload still boots the game; a level can be played and the
  *      progress survives another offline reload.
  *
- * Usage: npm run build && node e2e/webapp.cjs
- * Uses the project's `playwright` dev dependency (installed by npm ci; it downloads no browsers).
- * The browser comes from `npx playwright install --only-shell chromium`; /opt/pw-browsers/chromium
+ * Usage: pnpm build && node e2e/webapp.cjs
+ * Uses the project's `playwright` dev dependency (installed by pnpm install --frozen-lockfile; it downloads no browsers).
+ * The browser comes from `pnpm exec playwright install --only-shell chromium`; /opt/pw-browsers/chromium
  * is used instead when it exists.
  */
 const { chromium } = require('playwright');
