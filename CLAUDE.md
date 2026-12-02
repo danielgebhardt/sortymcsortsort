@@ -52,6 +52,17 @@ Check with `whoami`: `fjagent` means you are. Then these rules come first, over 
 - **No branches on Forgejo:** you have read access only, so Forgejo refuses any push to a branch (`main` included).
   Work on any local branch and hand your work in as a pull request pushed with AGit (below). Never merge, and don't
   ask how to get around this: the owner reviews and merges.
+- **Your own worktree, never the main checkout:** `git rev-parse --show-toplevel` must print a folder under
+  `/work/fjagent/sortymcsortsort/.claude/worktrees/`. If it prints `/work/fjagent/sortymcsortsort` itself, you are in the main
+  checkout: every new session starts from it, and a timer keeps it on `main` (on any other branch the timer stops and
+  the lab's alarm turns red). Don't edit, switch branches or commit there. Make your own worktree first, then work
+  only in it:
+  ```bash
+  git fetch origin main
+  git worktree add .claude/worktrees/<topic> -b <topic> origin/main
+  cd .claude/worktrees/<topic>
+  ```
+  If the main checkout is already off `main` or has uncommitted changes, leave it as it is and tell the owner.
 - **No tags or releases:** only the owner creates them (Forgejo refuses yours).
 - **A pull request is a push** (Forgejo's AGit flow). Pick one short topic per task (lower case, dashes), then:
   ```bash
