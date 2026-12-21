@@ -1,5 +1,5 @@
 configDependencies:
-  "@kahlani84/pnpm-config": "1.0.1"
+  "@kahlani84/pnpm-config": "1.1.0"
 include:
   "@kahlani84/pnpm-config": [catalog, catalogs.game]
 pnpmfile: []

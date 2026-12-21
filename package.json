@@ -14,16 +14,16 @@
   },
   "license": "UNLICENSED",
   "dependencies": {
-    "@capacitor/android": "8.7.1",
-    "@capacitor/core": "8.7.1",
+    "@capacitor/android": "catalog:game",
+    "@capacitor/core": "catalog:game",
     "@capacitor/haptics": "8.0.2",
     "@capacitor/preferences": "8.0.1",
     "@capacitor/status-bar": "8.0.4",
     "phaser": "catalog:game"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.7.1",
-    "@capacitor/ios": "8.7.1",
+    "@capacitor/cli": "catalog:game",
+    "@capacitor/ios": "catalog:game",
     "@types/node": "catalog:",
     "playwright": "catalog:",
     "sharp": "catalog:",
